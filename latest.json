@@ -1,16 +1,16 @@
 {
  "check": {
-  "salt": "d8ac71224b002097de6d67d40e851f4b",
-  "check": "cf1e85535e893558158e0d1747b46a60c8cb43224a1fbfb0a38ba188d9043a23"
+  "salt": "360fbec9b6a025d80e2018958ef64c52",
+  "check": "81a1d980b04d92f9e29329e0efa3e25b226854cce3b9ef5c1bf4f2cf1dbb4b98"
  },
  "app": {
-  "code": 31,
-  "name": "3.6.1",
-  "size": 95279899,
+  "code": 32,
+  "name": "3.7.0",
+  "size": 97851909,
   "parts": [
-   "app-31.0",
-   "app-31.1",
-   "app-31.2"
+   "app-32.0",
+   "app-32.1",
+   "app-32.2"
   ]
  }
 }
